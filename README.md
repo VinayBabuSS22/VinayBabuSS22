@@ -1,16 +1,43 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Vinay Babu Sankarasetty</h1>
 
-<!--
-**VinayBabuSS22/VinayBabuSS22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;Cloud+%26+DevOps+Enthusiast;AI%2FML+Learner;Passionate+Problem+Solver&center=true&width=500&height=45">
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+🎓 B.Tech Computer Science Student  
+💻 Passionate about Full Stack Development, Cloud, DevOps & AI/ML  
+📚 Currently learning MERN Stack & AWS  
+🎯 Preparing for Product Based Company Placements  
+⚡ Love building real-world impactful projects  
+
+---
+
+## 🛠️ Tech Stack
+
+Programming: C, JavaScript, Python  
+Web: HTML, CSS, React, Node.js, Express  
+Database: MongoDB, MySQL  
+Cloud & DevOps: AWS, Docker, Git, GitHub  
+
+---
+
+## 📌 Featured Projects
+
+🎯 PlaceMate
+🛒 Multi Vendor E-Commerce Web App  
+📋 Todo List Application  
+
+---
+
+## 📫 Connect With Me
+
+Email: vinaysetty22@gmail.com  
+LinkedIn: https://linkedin.com/in/vinaybabu-sankarasetty-1a7b48379  
+
+---
+
+⭐ From Vinay Babu Sankarasetty
