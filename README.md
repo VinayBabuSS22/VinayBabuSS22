@@ -18,7 +18,7 @@
 
 ## 🛠️ Tech Stack
 
-Programming: C, JavaScript, Python  
+Programming: Java, JavaScript, Python  
 Web: HTML, CSS, React, Node.js, Express  
 Database: MongoDB, MySQL  
 Cloud & DevOps: AWS, Docker, Git, GitHub  
